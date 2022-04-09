@@ -1,7 +1,7 @@
 # Git
 
 1. [Introduction](#introduction)
-1.1. What is Version Control?
+1.1. [What is Version Control?](#what is version control?)
 1.1. What is Git?
 1. [Terminology](#terminology)
 

@@ -52,7 +52,7 @@ Run the below commands to configure the identity:
     ` git configure user.email "deepak.sama26@gmail.com"`  
 
 
-
+  **Note:** To configure for all the projects, use `--global` in the above command.  Ex. `git configure --global user.name "Deepak"`
 
  ## Terminology
 * Commit : 

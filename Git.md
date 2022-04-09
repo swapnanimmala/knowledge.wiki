@@ -1,6 +1,6 @@
 # Git
 
-1. [Introduction](## Introduction)
+1. [Introduction](#introduction)
 
 
 

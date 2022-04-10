@@ -69,12 +69,12 @@ Run the below commands to configure the identity:
 | git init *\<repository\>*     | Creates the repository with given name \<repository\>                                                        |
 | git status                    | Shows the status of the current working directory or workspace or working tree                               |
 | git add   \<file/files\>      | Adds given file or files to staging area i.e it starts tracking file/files                                   |
-| git commit                    | Opens a editor to provide comments for change and record changes to the local repository with given comments |
-| git commit -m \"comments\"    | Moves the all the staged files to local repository with given comments                                       |
+| git commit                    | Opens an editor to provide comments for change and record changes to the local repository with given comments |
+| git commit -m \" comments \"    | Moves the all the staged files to the local repository with given comments                                       |
 | git rm \<file/files\>         | Untracks the given file/files and deletes file/files from file system                                        |
-| git rm  cached \<file/files\> | Untracks the given file/files and  but do not deletes file/files from file system                            |
-| git log                       | Show commit logs in repository in seqencial order with details                                               |
-| git log ---online             | Show commit logs in repository in sequencial order with details in single line                               |
+| git rm cached \<file/files\> | Untracks the given file/files and but do not delete file/files from file system                            |
+| git log                       | Show commit logs in a repository in sequential order with details                                               |
+| git log ---online             | Show commit logs in a repository in sequential order with details in single line                               |
 
 #### Diff commands
 
@@ -85,12 +85,14 @@ Run the below commands to configure the identity:
 | git diff --staged HEAD \<file/files\> | Show changes between staged file/files and committed file/files                      |
 | git diff \<commitid\> \<file/files\>  | Show changes between working tree file/files and file/files from specified commit id |
 
-### Woring with remote repository
+### Working with remote repository
 
 | git command              | Description                                                           |
 | ------------------------ | --------------------------------------------------------------------- |
 | git clone \<repository\> | Clone a remote repository into a new directory                        |
 | git clone \<repository\> | Clone a remote repository into a new directory                        |
 | git pull                 | Incorporates changes from a remote repository into the current branch |
-| git push                 | Updates remote repository with local repository chanages              |
-| git push                 | Updates remote repository with local repository chanages              |
+| git push                 | Updates remote repository with local repository changes               |
+| git push                 | Updates remote repository with local repository changes               |
+
+  * Note :* To work with remote repository you need to establish 

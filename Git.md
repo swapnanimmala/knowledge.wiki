@@ -85,4 +85,12 @@ Run the below commands to configure the identity:
 | git diff --staged HEAD \<file/files\> | Show changes between staged file/files and committed file/files                      |
 | git diff \<commitid\> \<file/files\>  | Show changes between working tree file/files and file/files from specified commit id |
 
+### Woring with remote repository
 
+| git command              | Description                                                           |
+| ------------------------ | --------------------------------------------------------------------- |
+| git clone \<repository\> | Clone a remote repository into a new directory                        |
+| git clone \<repository\> | Clone a remote repository into a new directory                        |
+| git pull                 | Incorporates changes from a remote repository into the current branch |
+| git push                 | Updates remote repository with local repository chanages              |
+| git push                 | Updates remote repository with local repository chanages              |

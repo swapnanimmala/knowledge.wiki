@@ -78,4 +78,11 @@ Run the below commands to configure the identity:
 
 #### Diff commands
 
+| git command                           | Description                                                                          |
+| ------------------------------------- | ------------------------------------------------------------------------------------ |
+| git diff \<file/files\>               | Show changes between working tree file/files and staged file/files                   |
+| git diff HEAD \<file/files\>          | Show changes between working tree file/files and committed file/files                |
+| git diff --staged HEAD \<file/files\> | Show changes between staged file/files and committed file/files                      |
+| git diff \<commitid\> \<file/files\>  | Show changes between working tree file/files and file/files from specified commit id |
+
 

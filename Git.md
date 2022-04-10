@@ -59,3 +59,23 @@ Run the below commands to configure the identity:
 * Head
 ## Architecture
 ![Architecture](https://github.com/swapnanimmala/knowledge/blob/main/git_architecture.png)
+## Commands Reference
+### Woring on local repository
+#### Basic commands
+
+| git command                   | Description                                                                                                  |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| git init                      | Turn current working directory to git repository.                                                            |
+| git init *\<repository\>*     | Creates the repository with given name \<repository\>                                                        |
+| git status                    | Shows the status of the current working directory or workspace or working tree                               |
+| git add   \<file/files\>      | Adds given file or files to staging area i.e it starts tracking file/files                                   |
+| git commit                    | Opens a editor to provide comments for change and record changes to the local repository with given comments |
+| git commit -m \"comments\"    | Moves the all the staged files to local repository with given comments                                       |
+| git rm \<file/files\>         | Untracks the given file/files and deletes file/files from file system                                        |
+| git rm  cached \<file/files\> | Untracks the given file/files and  but do not deletes file/files from file system                            |
+| git log                       | Show commit logs in repository in seqencial order with details                                               |
+| git log ---online             | Show commit logs in repository in sequencial order with details in single line                               |
+
+#### Diff commands
+
+

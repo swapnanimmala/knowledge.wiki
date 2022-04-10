@@ -8,7 +8,7 @@
    1. [Verification](#verification)
    1. [Configuring](#configuring)
 1. [Terminology](#terminology)
-
+2. [Architecture](#architecture)
 
 ## Introduction
 
@@ -57,4 +57,5 @@ Run the below commands to configure the identity:
  ## Terminology
 * Commit : 
 * Head
-
+## Architecture
+![Architecture](https://github.com/swapnanimmala/knowledge/blob/main/git_architecture.png)

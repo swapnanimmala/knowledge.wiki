@@ -30,5 +30,12 @@
 1. Once the remote receives the message encrypted with a secret key and remote can only decrypt it and marks the client as verified.
 1. With this a secure communication tunnel is established.
 
-## SSH Communication
+### SSH Communication
 ![SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)
+
+### Generating cryptographic keypair for SSH
+### MacOs and Linux based machines
+> We use the _**ssh-keygen**_ tool to generate key pairs.  Below is the command
+``` shellscript
+ssh-keygen -t rsa -b 4096
+```

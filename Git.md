@@ -105,4 +105,4 @@ Run the below commands to configure the identity:
 | git push                 | Updates remote repository with local repository changes               |
 | git push                 | Updates remote repository with local repository changes               |
 
-  ***Note :*** To work with a remote repository you need to establish secured shell authentication mechanism
+  ***Note:*** To work with a remote repository you need to establish a secured shell authentication mechanism

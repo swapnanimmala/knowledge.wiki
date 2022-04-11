@@ -24,4 +24,5 @@
 1. With this a secure communication tunnel is established.
 
 ## SSH Communication
-[SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)
+![SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)
+![SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)

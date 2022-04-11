@@ -65,8 +65,8 @@ Run the below commands to configure the identity:
 
 | git command                   | Description                                                                                                  |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| git init                      | Turn current working directory to git repository.                                                            |
-| git init *\<repository\>*     | Creates the repository with given name \<repository\>                                                        |
+| git init                      | Turns the current working directory to the git repository.                                                            |
+| git init *\<repository\>*     | Creates the repository with the given name \<repository\>                                                        |
 | git status                    | Shows the status of the current working directory or workspace or working tree                               |
 | git add   \<file/files\>      | Adds given file or files to staging area i.e it starts tracking file/files                                   |
 | git commit                    | Opens an editor to provide comments for change and record changes to the local repository with given comments |
@@ -85,7 +85,16 @@ Run the below commands to configure the identity:
 | git diff --staged HEAD \<file/files\> | Show changes between staged file/files and committed file/files                      |
 | git diff \<commitid\> \<file/files\>  | Show changes between working tree file/files and file/files from specified commit id |
 
-### Working with remote repository
+#### Branch commands
+| git command                     | Description                                                             |
+| ------------------------------- | ----------------------------------------------------------------------- |
+| git branch                      | Lists all the branches.  Show * infront of the current or active branch |
+| git branch  \<branch-name\>     | creates a branch with given branch name                                 |
+| git checkout \<branch-name\>    | Switch to branch **branch-name**                                        |
+| git checkout -b \<branch-name\> | Creates and Switches to branch **branch-name**                          |
+| git checkout \<branch-name\>    | Switch to branch **branch-name**                                        |
+
+### Working with the remote repository
 
 | git command              | Description                                                           |
 | ------------------------ | --------------------------------------------------------------------- |
@@ -95,4 +104,4 @@ Run the below commands to configure the identity:
 | git push                 | Updates remote repository with local repository changes               |
 | git push                 | Updates remote repository with local repository changes               |
 
-  * Note :* To work with remote repository you need to establish 
+  * Note :* To work with a remote repository you need to establish secured shell authentication mechanism

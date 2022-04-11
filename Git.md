@@ -22,7 +22,7 @@
 > Different software can be installed on different operating systems.  
  * On Mac, Linux, and centOs operating systems we can use their [package managers](#package-managers) to install software.  We need to use [`sudo`](#sudo) to execute these commands 
    * Mac : `sudo brew install git`
-   * Linux: `sudo apt install git`
+   * Linux: `sudo apt-get install git`
    * centOS: `sudo yum install git`
  * Windows: On widows download git from <https://git-scm.com/downloads> and click on installer and follow instructions to finish the installation.
 > Note: Follow [Installations](#) to get more details about installations in general for different operating systems

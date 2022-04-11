@@ -93,6 +93,7 @@ Run the below commands to configure the identity:
 | git checkout \<branch-name\>    | Switch to branch **branch-name**                                        |
 | git checkout -b \<branch-name\> | Creates and Switches to branch **branch-name**                          |
 | git checkout \<branch-name\>    | Switch to branch **branch-name**                                        |
+| git branch  -d \<branch-name\>  | deletes a branch with given branch name                                 |
 
 ### Working with the remote repository
 

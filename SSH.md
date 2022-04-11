@@ -22,3 +22,6 @@
 1. Once the client has the secret key from the remote, it sends the remote a message encrypting it with the secret key to identify itself.
 1. Once the remote receives the message encrypted with a secret key and remote can only decrypt it and marks the client as verified.
 1. With this a secure communication tunnel is established.
+
+## SSH Communication
+[SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)

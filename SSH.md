@@ -1,5 +1,12 @@
 
-#SSH 
+# SSH 
+
+* [Introduction](#introduction)
+   * [What is SSH?](#what-is-ssh)
+   * [How does it work?](#how-does-it-work)
+* [SSH Communication](#ssh-communication)
+
+
 
 ## Introduction 
 ### What is SSH?
@@ -24,5 +31,4 @@
 1. With this a secure communication tunnel is established.
 
 ## SSH Communication
-![SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)
 ![SSH Communication](https://github.com/swapnanimmala/knowledge/blob/main/ssh_connection.png)

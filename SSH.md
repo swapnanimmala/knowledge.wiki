@@ -36,6 +36,24 @@
 ### Generating cryptographic keypair for SSH
 ### MacOs and Linux based machines
 > We use the _**ssh-keygen**_ tool to generate key pairs.  Below is the command
-``` shellscript
-ssh-keygen -t rsa -b 4096
+#### Syntax:
 ```
+   ssh-keygen -t <algorithm> -b <key-size>
+
+```
+
+#### Example:
+
+```shellscript
+
+   ssh-keygen -t rsa -b 4096
+
+```
+   * When you run the command it ask for file to save.  Press enter if you want to go by default name.  By default the tool stores public and private keys in _id_\<algorithm_name\>.pub_ and _id_\<algorithm_name\>_ respectively.
+   * Next it asks pass phrase and confirmation of pass phrase.  You can choose to press enter to generate key pair without pass phrase
+
+#### Sample Output
+![output](https://github.com/swapnanimmala/knowledge/blob/main/ssh-keygen-output.png)
+
+
+

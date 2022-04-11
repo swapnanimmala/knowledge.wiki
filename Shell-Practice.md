@@ -1,17 +1,16 @@
 ### Exercise 1:
 ```
-    Exercise 1:
-    1. Shell script to check if directory exists create one if doesnt exist, 
-    2. change to directory if exists 
-    3. pass an argument for no of files to be created and create those many files with naming sequence as below with text as 
-    'DevOps is fun, I love machines and im liking linux. Linux is an open-source OS'. 
-    4. Now replace text from linux to DevOps and 
+    1. Shell script to check if directory exists create one if doesn't exist, 
+    2. change to the directory if exists 
+    3. pass an argument for no of files to be created and create those many files with the naming sequence as below with text as 
+    'DevOps is fun, I love machines, and I'm liking Linux. Linux is an open-source OS'. 
+    4. Now replace text from Linux to DevOps and 
     5. print no of word count matched with DevOps against each file. 
-    6. Finally delete all files inside directory
+    6. Finally delete all files inside the directory
 
     Input : 3 or 4 or 5
 
-    FileName Ex: linux1.txt, linux2.txt etc based on input
+    FileName Ex: linux1.txt, linux2.txt, etc based on input
 
     Output: 
         linux1 3 ( no extension)

@@ -43,7 +43,7 @@
 
 #### Example:
 
-```shellscript
+```shells cript
 
    ssh-keygen -t rsa -b 4096
 

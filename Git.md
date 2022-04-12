@@ -46,10 +46,10 @@ Run the below commands to configure the identity:
   * Example:   
 
 
-    ` git configure user.name "Deepak Reddy Sama"`    
+    ` git config user.name "Deepak Reddy Sama"`    
 
 
-    ` git configure user.email "deepak.sama26@gmail.com"`  
+    ` git config user.email "deepak.sama26@gmail.com"`  
 
 
   **Note:** To configure for all the projects, use `--global` in the above command.  Ex. `git configure --global user.name "Deepak"`

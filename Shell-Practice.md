@@ -31,7 +31,6 @@ do
         *) exit;;
     esac
 done
-
 echo "Directory to be created: $dir"
 echo "Number of text files in it should be $num"
 
@@ -55,6 +54,7 @@ do
     echo $file: $(cat $file)
 done
 echo "Replacing the word linux with DevOps in all the files:"
+sleep 2
 for file in $(ls linux*.txt)
 do
     sed  's/linux/DevOps/ig' $file > temp.txt
@@ -67,14 +67,14 @@ do
     count=$(grep -o  'DevOps' $file | wc -l)
     echo $(echo $file | cut -f1 -d '.') $count
 done
-
-echo "Now deleting all the files in $dir directory"
+echo "Now deleting all the files in $dir directory..."
 for file in $(ls linux*.txt)
 do
     rm $file
 done
 cd ..
-echo "List of files in $dir after deleting is :
+sleep 2
+echo "List of files in "$dir" after deleting is :
 $(ls -a $dir)"
 
 ```

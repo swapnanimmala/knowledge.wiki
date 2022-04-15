@@ -1,4 +1,6 @@
-### Exercise 1:
+### Day 5(April 8th): 
+Exercise:
+
 ```
     1. Shell script to check if directory exists create one if doesn't exist, 
     2. change to the directory if exists 

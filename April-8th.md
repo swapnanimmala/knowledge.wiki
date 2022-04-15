@@ -1,5 +1,4 @@
-### Day 5(April 8th): 
-Exercise:
+## Assignment
 
 ```
     1. Shell script to check if directory exists create one if doesn't exist, 
@@ -22,6 +21,7 @@ Exercise:
     case-insensitive search and replace"
 ```   
 
+## Solution:
 
 ```shell script 
 #!bin/bash

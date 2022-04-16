@@ -22,10 +22,13 @@ echo "first file" > file1.txt
 echo "second file" > file2.txt
 echo "third file" > file3.txt
 currentdate=$(date +%F)
+echo "Today's date is:" $currentdate
 for name in *.txt
 do
   mv $name $currentdate-$name
-  echo "File name prefixed with date" $currentdate-$name
+  echo "File name prefixed with date:" $currentdate-$name
 done
+
+
 
 ```

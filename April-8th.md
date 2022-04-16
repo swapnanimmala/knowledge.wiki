@@ -21,7 +21,7 @@
     case-insensitive search and replace"
 ```   
 
-## Solution:
+## Solution: (base) Deepaks-MBP:practice dsama$ sh exercise2.sh -d swapna1 -n 3
 
 ```shell script 
 #!bin/bash

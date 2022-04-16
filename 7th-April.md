@@ -12,7 +12,7 @@ For example, if i have 3 files in the current directory and
  today is April 08,2022 it would change name from 
 “test.txt” to “2022–04–08-test.txt”."
 ```
-## Solution:
+## Solution: (base) Deepaks-MBP:swapna dsama$ sh date.sh
 
 ``` shell script
 
